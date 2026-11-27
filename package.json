@@ -1,0 +1,13 @@
+{
+  "name": "apuracao-2026",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-timeout=20000 --test-force-exit test/*.test.js",
+    "relay": "node server/tse-relay.js",
+    "db:verificar": "node tools/supabase-verificar.js",
+    "db:carregar": "node tools/supabase-carregar.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.117.3"
+  }
+}

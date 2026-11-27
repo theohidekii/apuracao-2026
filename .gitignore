@@ -1,0 +1,6 @@
+.env
+node_modules/
+tools/_cache2026/
+tools/dados-2026/
+__pycache__/
+*.pyc
